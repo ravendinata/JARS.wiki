@@ -10,7 +10,7 @@ You _**must**_ install Java if you plan to use the autocorrect feature when gene
 4. It is recommended to not directly run the JARS software from the installer once installation is done. Instead, close the installer, then search for the program in the Windows start menu. This is because the installer needs to inject variables into the OS environment and it takes some time to get the environment updated.
 
 ### What OS can JARS be installed on?
-As of the time writing of this wiki, JARS can unfortunately only run on Windows 10 or Windows 11.
+As of the time writing of this wiki, JARS can unfortunately only run on Windows 10 or Windows 11. There are no plans yet to build JARS for Mac OS anytime soon because demand is low.
 
 ### Why is the JARS installer file very huge?
 The JARS installer packages an offline installer of Java Runtime Edition (JRE) as well as the entire Language Tool package which are both used for the autocorrect feature in the software. There are plans to have a separate installer that does not include these packages and hence have a smaller file size. With the minimal installer, installation of Java Runtime Edition (or simply Java) as well as Language Tool package is optional and can be done only when autocomplete is to be used.
