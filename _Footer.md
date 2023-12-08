@@ -1,2 +1,2 @@
 Written by: Raven Limadinata from JAC School Research and Development Team  
-If you need to contact me please send an email to [raven.limadinata@jacschool.sch.id](mailto:raven.limadinata@jacschool.sch.id).
+If you need to contact me please send an email to [raven.limadinata@jacschool.sch.id](mailto:raven.limadinata@jacschool.sch.id)
