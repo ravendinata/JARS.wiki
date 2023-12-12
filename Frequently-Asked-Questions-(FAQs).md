@@ -1,7 +1,7 @@
 Below are some frequently asked questions regarding JARS
 
 ## Installation
-### How to install download and install JARS?
+### How to download and install JARS?
 Please check the [JARS Installation Guide](https://github.com/ravendinata/JARS/wiki/Installation-Guide).
 
 ### What OS can JARS be installed on?
