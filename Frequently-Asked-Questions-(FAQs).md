@@ -23,7 +23,7 @@ And since DOCX is predominantly created by Microsoft, their document processing 
 
 And due to all of the aforementioned reason(s) above, JARS requires users to have Microsoft Office installed to use the PDF copy creation feature. However, users are not mandated to install Microsoft Office on their device. JARS is smart enough to know if Microsoft Office is installed or not and disable the feature if Microsoft Office is not installed.
 
-_Note: The COM service that JARS uses requires Desktop Microsoft Office to be installed. JARS will not be able to utilize the online version of Microsoft Office (Microsoft 365)._
+> Note: The COM service that JARS uses requires Desktop Microsoft Office to be installed. JARS will not be able to utilize the online version of Microsoft Office (Microsoft 365).
 
 ## Bug and Issue Reporting
 ### How can I report an issue I am having?
