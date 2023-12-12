@@ -1,4 +1,4 @@
-# Installation
+# Install
 There are two installation types that JARS offers:
 1. Full installation - this installation includes the core JARS software, built-in resources, Java Runtime Edition and Language Tool package. Both dependencies are required to use the autocorrect feature.
 2. Minimal installation - this installation only includes the core JARS software, and the built-in resources.
