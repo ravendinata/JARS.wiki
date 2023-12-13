@@ -31,5 +31,5 @@ You _**must**_ install Java if you plan to use the autocorrect feature when gene
 # Uninstall
 To uninstall JARS from your computer, follow the steps below:
 1. Open Windows Explorer or other explorers that you may prefer. Then, navigate to C:/Program Files (x86)/JARS.
-2. Run the unins000.exe file
+2. Run the unins000.exe file.
 3. Follow through the wizard and JARS should be removed from your computer.
