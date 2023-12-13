@@ -3,16 +3,16 @@
 **Storage:** ~550MB (Full Install) / ~120MB (Minimal Install)
 
 **Minimum Hardware**  
-**CPU:** Intel Core i3-5005U @ 2.00 GHz 2core/4thread (\*)  
+**CPU:** Intel Core i3-5005U @ 2.00 GHz 2core/4thread (\*)
 **RAM:** 4GB
 
 **Recommended Hardware**  
 **CPU:** Intel Core i5-8250U @ 1.60 GHz 4core/8thread  
 **RAM:** 8GB (\*\*)  
   
-> Side notes on hardware sizing:  
-> _\*) Intel Core i3-5005U sounds like a pretty high power processor but an Intel Celeron N4100 is actually faster than that processor - according to PassMark scores. So, please check your hardware accordingly and do not feel like a Celeron is weak if you have a celeron._  
-> _\*\*) Although 8GB is **recommended**, 4GB should run well enough if the grammar checking feature is not intensively used._
+> [!NOTE]
+> _\*)_ Intel Core i3-5005U sounds like a pretty high power processor but an Intel Celeron N4100 is actually faster than that processor - according to PassMark scores. So, please check your hardware accordingly and do not feel like a Celeron is weak if you have a celeron.  
+> _\*\*)_ Although 8GB is **recommended**, 4GB should run well enough if the grammar checking feature is not intensively used.
 
 # Install
 There are two installation types that JARS offers:
