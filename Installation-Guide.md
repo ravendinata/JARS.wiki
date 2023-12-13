@@ -8,7 +8,7 @@
 
 ### Recommended Hardware
 **CPU:** Intel Core i5-8250U @ 1.60 GHz 4core/8thread  
-**RAM:** 8GB\*\*  
+**RAM:** 8GB (\*\*)  
   
 > Side notes on hardware sizing:  
 > _\*) Intel Core i3-5005U sounds like a pretty high power processor but an Intel Celeron N4100 is actually faster than that processor - according to PassMark scores. So, please check your hardware accordingly and do not feel like a Celeron is weak if you have a celeron._  
