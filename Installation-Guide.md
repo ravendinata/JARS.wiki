@@ -1,3 +1,19 @@
+# System Requirements
+**OS:** Windows 10 20H2 or newer; or Windows 11 22H2 or newer  
+**Storage:** ~550MB (Full Install) / ~120MB (Minimal Install)
+
+### Minimum Hardware
+**CPU:** Intel Core i3-5005U @ 2.00 GHz 2core/4thread (\*)  
+**RAM:** 4GB
+
+### Recommended Hardware
+**CPU:** Intel Core i5-8250U @ 1.60 GHz 4core/8thread  
+**RAM:** 8GB\*\*  
+  
+> Side notes on hardware sizing:  
+> _\*) Intel Core i3-5005U sounds like a pretty high power processor but an Intel Celeron N4100 is actually faster than that processor - according to PassMark scores. So, please check your hardware accordingly and do not feel like a Celeron is weak if you have a celeron._  
+> _\*\*) Although 8GB is **recommended**, 4GB should run well enough if the grammar checking feature is not intensively used._
+
 # Install
 There are two installation types that JARS offers:
 1. Full installation - this installation includes the core JARS software, built-in resources, Java Runtime Edition and Language Tool package. Both dependencies are required to use the autocorrect feature.
