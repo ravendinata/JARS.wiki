@@ -2,11 +2,11 @@
 **OS:** Windows 10 20H2 or newer; or Windows 11 22H2 or newer  
 **Storage:** ~550MB (Full Install) / ~120MB (Minimal Install)
 
-**Minimum Hardware**
+**Minimum Hardware**  
 **CPU:** Intel Core i3-5005U @ 2.00 GHz 2core/4thread (\*)  
 **RAM:** 4GB
 
-**Recommended Hardware**
+**Recommended Hardware**  
 **CPU:** Intel Core i5-8250U @ 1.60 GHz 4core/8thread  
 **RAM:** 8GB (\*\*)  
   
