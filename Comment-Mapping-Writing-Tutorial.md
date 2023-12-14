@@ -80,30 +80,30 @@ The result of the joining and keyword replacement is the final comment for the s
 
 # How to create a proper mapping?
 ## Comment Generator Workflow Must Knows
-Creating a proper comment mapping is a relatively simple once you are familiar with the workflow of the comment generator. Here are some key things to know about the comment generator workflow:
+Creating a proper comment mapping is relatively simple once you are familiar with the workflow of the comment generator. Here are some key things to know about the comment generator workflow:
 1. The generator reads from top to bottom. Hence, the comments will also be assembled in that order. So, try to read the mappings from top to bottom taking into account different grades for each S&A item.
-2. Positive sentences are any sentences that does not start with `However`. Any sentence that begins with the word "However" will be considered as a negative sentence. Further, the generator will remove subsequent occurrences of the word "However" and turn in into 'plain sentences'.
+2. Positive sentences are any sentences that do not start with `However`. Any sentence that begins with the word "However" will be considered a negative sentence. Further, the generator will remove subsequent occurrences of the word "However" and turn them into 'plain sentences'.
 3. Negative sentences are always placed after positive sentences. 
-4. The generator ignores empty maps. You can utilize this to not provide a comment for certain conditions.
-5. The generator supports more than 8 S&A goals. However, the generator works best when you have about 4-6 goals.
-6. The generator generally removes the first occurrence of the word `Also` to prevent the text from having too many repetitive usage of "also". So, it is recommended to always add the word "also" where necessary because the generator will intelligently select when to use it and when to remove it.
+4. The generator ignores empty maps. You can utilize this to not provide a comment under certain conditions.
+5. The generator supports more than 8 S&A goals. However, the generator works best when you have about 4–6 goals.
+6. The generator generally removes the first occurrence of the word `Also` to prevent the text from having too many repetitive usages of "also". So, it is recommended to always add the word "also" where necessary because the generator will intelligently select when to use it and when to remove it.
 
 ## Keywords
 The comment generator currently supports the following keywords:
-- `{pronoun}`: This will be transformed into `He` or `She` according to the student's gender as listed in the grader report.
-- `{adjective}`: This will be transformed into `His` or `Her` according to the student's gender as listed in the grader report.
+- `{pronoun}`: This will be transformed into `He` or `She` according to the student's gender, as listed in the grader report.
+- `{adjective}`: This will be transformed into `His` or `Her` according to the student's gender, as listed in the grader report.
 - `{short_name}`: This will be transformed into the student's nickname or short name as listed in the grader report.
 > [!WARNING]
 > - These keywords are case sensitive! Always use lowercase when typing in these keywords.
 > - The curly braces `{}` are required! If you omit them, they will not be transformed to the correct words.
 
 ## Do It Yourself
-Now that you have known some key details in the workflow, try to make your own comment mapping.
+Now that you know some key details in the workflow, try to make your own comment mapping.
 > [!TIP]
 > Start off by writing the intro and closing sentences first because they generally don't need to be in logical sync with the rest of the items.
 
 ### Comment structure and content
-When writing the comments for an S&A goal, the contents of the comment generally reflect the goal to be achieved. For instance, if the goal is about "Has a creative way of using art media", the comments will usually sound like the following sample sentences:
+When writing the comments for an S&A goal, the contents of the comment generally reflect the goal to be achieved. For instance, if the goal is "Has a creative way of using art media", the comments will usually sound like the following sample sentences:
 - {pronoun} also has a creative way of using art media _(Positive)_
 - {pronoun} is also very creative in using various art media _(Positive)_
 - (pronoun}'s creativity in using art media is outstanding _(Positive)_
