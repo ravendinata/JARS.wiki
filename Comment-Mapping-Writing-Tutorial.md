@@ -259,4 +259,4 @@ For example:
 > 2. Start the Report Generator
 > 3. Select your grader report file
 > 4. On the bottom left of the window, there is a `Test Comment Gen` button. Click on that button to start the tool.
-> 5. Once done, go to the folder where you store the grader report. There, you should find a new Excel file with the name of your grader report but with `CGen_Test_` prepended in front of it. For example, if your grader report is called "AAA.xlsm", the output file will be "CGen_Test_AAA.xlsx".
+> 5. Once done, go to the folder where you store the grader report. There, you should find a new Excel file with the name of your grader report but with `CGen_Test_` prepended in front of it. For example, if your grader report is called `AAA.xlsm`, the output file will be `CGen_Test_AAA.xlsx`.
