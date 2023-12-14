@@ -201,7 +201,7 @@ positive_text = "{pronoun} has an outstanding art expression, and {pronoun} is a
 negative_text = "However, {pronoun} needs to develop {adjective} sense of colour more, and {pronoun} also needs to develop {adjective} creativity more"
 ```
 
-Then, the system will join all the texts and replace the keywords enclosed with the curly braces {} and transform them accordingly.
+Then, the system will join all the texts and replace the keywords enclosed with the curly braces `{}` and transform them accordingly.
 > [!NOTE]
 > Available keywords are discussed in the next section.
 
