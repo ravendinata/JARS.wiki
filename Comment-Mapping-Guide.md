@@ -202,6 +202,7 @@ negative_text = "However, {pronoun} needs to develop {adjective} sense of colour
 ```
 
 Then, the system will join all the texts and replace the keywords enclosed with the curly braces {} and transform them accordingly.
+> [!NOTE]
 > Available keywords are discussed in the next section.
 
 The result of the joining and keyword replacement is the final comment for the student.
