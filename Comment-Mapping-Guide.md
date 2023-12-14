@@ -205,3 +205,53 @@ Then, the system will join all the texts and replace the keywords enclosed with 
 > Available keywords are discussed in the next section.
 
 The result of the joining and keyword replacement is the final comment for the student.
+
+# How to create a proper mapping?
+## Comment Generator Workflow Must Knows
+Creating a proper comment mapping is a relatively simple once you are familiar with the workflow of the comment generator. Here are some key things to know about the comment generator workflow:
+1. The generator reads from top to bottom. Hence, the comments will also be assembled in that order. So, try to create read the mappings from top to bottom taking into account different grades for each S&A item.
+2. Positive sentences are any sentences that does not start with `However`. Any sentence that begins with the word "However" will be considered as a negative sentence. Further, the generator will remove subsequent occurrences of the word "However" and turn in into 'plain sentences'.
+3. Negative sentences are always placed after positive sentences. 
+4. The generator ignores empty maps. You can utilize this to not provide a comment for certain conditions.
+5. The generator supports more than 8 S&A goals. However, the generator works best when you have about 4-6 goals.
+6. The generator generally removes the first occurrence of the word `Also` to prevent the text from having too many repetitive usage of "also". So, it is recommended to always add the word "also" where necessary because the generator will intelligently select when to use it and when to remove it.
+
+## Keywords
+The comment generator currently supports the following keywords:
+- `{pronoun}`: This will be transformed into `He` or `She` according to the student's gender as listed in the grader report.
+- `{adjective}`: This will be transformed into `His` or `Her` according to the student's gender as listed in the grader report.
+- `{short_name}`: This will be transformed into the student's nickname or short name as listed in the grader report.
+
+## Do It Yourself
+Now that you have known some key details in the workflow, try to make your own comment mapping.
+> [!TIP]
+> Start off by writing the intro and closing sentences first because they generally don't need to be in logical sync with the rest of the items.
+
+### Comment structure and content
+When writing the comments for an S&A goal, the contents of the comment generally reflect the goal to be achieved. For instance, if the goal is about "Has a creative way of using art media", the comments will usually sound like the following sample sentences:
+- {pronoun} also has a creative way of using art media _(Positive)_
+- {pronoun} is also very creative in using various art media _(Positive)_
+- (pronoun}'s creativity in using art media is outstanding _(Positive)_
+- However, {pronoun} needs more encouragement to improve {adjective} creative way of using art media _(Negative)_
+- However, {pronoun} needs to improve {adjective} ways of using creative media _(Negative)_
+
+As mentioned above, there are two kinds of sentences: Positive and Negative. Negative sentences **always** start with "However". And, negative sentences are **always** placed **after** the positive sentences. So, plan accordingly which grade level for each goal will receive a negative comment. It is important to plan well to avoid having comments that are not cohesive.
+
+> [!NOTE]
+> Negative comments should not always imply bad or very bad meanings. A negative comment can also be a constructive feedback.
+
+### Comment self-assembly
+While laying out all of the comments, try to read them from top to bottom as if you are assembling a comment for a student. Create an imaginary student as a persona and replace the keywords according to the persona's attributes (gender, name, etc) to help you make the sentences clearer. This will help you know how the generated comments will be. Also, try to follow the logical structure of the grades. What is meant by this is, use scenarios that are as close as possible to real life grades. This will help you ensure that the comment is cohesive.
+
+For example:  
+- It is impossible for a student to have an overall grade of "A" but all his/her goal grades are marked "D".
+- Generally (by rule at least) it is nearly impossible for a student who has a majority result of "A~B" to have one 'outlier' grade that falls into "D". Same goes the other way around. If a student performs bad (most of their grades are "D"), it is nearly impossible that there is one goal where they can obtain a grade of "A".
+
+> [!TIP]
+> You can use the comment generator test suite to help you generate all possible combinations of comments. You can do this by:  
+> _Note: This tool requires the autocorrect feature to be usable (Java and Language Tool package must be installed)_
+> 1. Opening JARS
+> 2. Start the Report Generator
+> 3. Select your grader report file
+> 4. On the bottom left of the window, there is a `Test Comment Gen` button. Click on that button to start the tool.
+> 5. Once done, go to the folder where you store the grader report. There, you should find a new Excel file with the name of your grader report but with `CGen_Test_` prepended in front of it. For example, if your grader report is called "AAA.xlsm", the output file will be "CGen_Test_AAA.xlsx".
