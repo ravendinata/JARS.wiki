@@ -1,5 +1,8 @@
 # Introduction
-JARS offers an automated solution to generating student course reports. However, automating means a lot of prep-work needs to be done. One of the hardest parts is to create a proper **Comment Mapping**. A comment mapping is simply a matrix table that maps a comment to a grade score, and the skills and assessment goal. The comment mapping also maps a comment to the grade score for both the opening sentence, and the closing sentence. A sample mapping is shown below:
+JARS offers an automated solution to generating student course reports. However, automating means a lot of prep-work needs to be done. One of the hardest parts is to create a proper **Comment Mapping**. A comment mapping is simply a matrix table that maps a comment to a grade score, and the skills and assessment goal. The comment mapping also maps a comment to the grade score for both the opening sentence, and the closing sentence. 
+
+## Example
+A sample mapping is shown below:
 
 S&A   Item | A | B | C | D
 -- | -- | -- | -- | --
@@ -11,7 +14,6 @@ Has a good sense of colour which he or she applies to artwork | Moreover,   {pro
 Develops creativity |   |   | However,   {pronoun} also needs to develop {adjective} creativity more | However,   {pronoun} also needs to develop {adjective} creativity more
 Closing | Keep   up your good work, {short_name}! | Keep   practicing, {short_name}! | Keep   trying, {short_name}! | Keep   trying, {short_name}!
 
-## Example
 So, for example if we have a student named "Fu". Fu scores as follows:
 - Shows good art expression: A
 - Has a creative way of using art media: B
