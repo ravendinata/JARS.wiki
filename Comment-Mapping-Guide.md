@@ -152,7 +152,7 @@ So, for example if we have a student named 'Fu'. 'Fu' scores as follows:
 - Overall Grade: A  
 
 The resulting comment will be:  
-Fu is an attentive and respectful student. She has an outstanding art expression, and she is able to use art to express ideas and feelings. However, she needs to develop her sense of colour more, and she also needs to develop her creativity more. Keep up your good work, Fu!  
+> Fu is an attentive and respectful student. She has an outstanding art expression, and she is able to use art to express ideas and feelings. However, she needs to develop her sense of colour more, and she also needs to develop her creativity more. Keep up your good work, Fu!  
 
 **Let's see how the comment is generated step-by-step:**  
 The system will first collect sentences from the comment mapping section. While collecting the sentences, the system will also detect which sentences are positive and which are negative (though this excludes the opening and closing sentences). Details on how the detection is done will be discussed further in the next section.  
