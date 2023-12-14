@@ -210,7 +210,7 @@ The result of the joining and keyword replacement is the final comment for the s
 # How to create a proper mapping?
 ## Comment Generator Workflow Must Knows
 Creating a proper comment mapping is a relatively simple once you are familiar with the workflow of the comment generator. Here are some key things to know about the comment generator workflow:
-1. The generator reads from top to bottom. Hence, the comments will also be assembled in that order. So, try to create read the mappings from top to bottom taking into account different grades for each S&A item.
+1. The generator reads from top to bottom. Hence, the comments will also be assembled in that order. So, try to read the mappings from top to bottom taking into account different grades for each S&A item.
 2. Positive sentences are any sentences that does not start with `However`. Any sentence that begins with the word "However" will be considered as a negative sentence. Further, the generator will remove subsequent occurrences of the word "However" and turn in into 'plain sentences'.
 3. Negative sentences are always placed after positive sentences. 
 4. The generator ignores empty maps. You can utilize this to not provide a comment for certain conditions.
@@ -240,6 +240,8 @@ When writing the comments for an S&A goal, the contents of the comment generally
 - However, {pronoun} needs to improve {adjective} ways of using creative media _(Negative)_
 
 As mentioned above, there are two kinds of sentences: Positive and Negative. Negative sentences **always** start with "However". And, negative sentences are **always** placed **after** the positive sentences. So, plan accordingly which grade level for each goal will receive a negative comment. It is important to plan well to avoid having comments that are not cohesive.
+
+Regarding sentence lengths, there are technically no limitation on how long a sentence can be. However, it is recommended to keep the sentences as concise as possible. As an unwritten rule, about 9-12 words (including keywords and conjunctions) should be the maximum number of words per mapped sentence. A concise sentence keeps the final length of the comment short. This will make the readers more convenient because at a glance, the comment looks less time consuming to read. Having shorter but more concise sentences also mean a lot more information regarding the student's achievement can be packed to the same comment length which is beneficial for everyone. 
 
 > [!NOTE]
 > Negative comments should not always imply bad or very bad meanings. A negative comment can also be a constructive feedback.
