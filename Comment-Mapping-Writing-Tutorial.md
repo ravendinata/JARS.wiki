@@ -240,11 +240,10 @@ When writing the comments for an S&A goal, the contents of the comment generally
 - However, {pronoun} needs to improve {adjective} ways of using creative media _(Negative)_
 
 As mentioned above, there are two kinds of sentences: Positive and Negative. Negative sentences **always** start with "However". And, negative sentences are **always** placed **after** the positive sentences. So, plan accordingly which grade level for each goal will receive a negative comment. It is important to plan well to avoid having comments that are not cohesive.
-
-Regarding sentence lengths, there are technically no limitation on how long a sentence can be. However, it is recommended to keep the sentences as concise as possible. As an unwritten rule, about 9-12 words (including keywords and conjunctions) should be the maximum number of words per mapped sentence. A concise sentence keeps the final length of the comment short. This will make the readers more convenient because at a glance, the comment looks less time consuming to read. Having shorter but more concise sentences also mean a lot more information regarding the student's achievement can be packed to the same comment length which is beneficial for everyone. 
-
 > [!NOTE]
 > Negative comments should not always imply bad or very bad meanings. A negative comment can also be a constructive feedback.
+
+Regarding sentence lengths, there are technically no limitation on how long a sentence can be. However, it is recommended to keep the sentences as concise as possible. As an unwritten rule, about 9-12 words (including keywords and conjunctions) should be the maximum number of words per mapped sentence. A concise sentence keeps the final length of the comment short. This will make the readers more convenient because at a glance, the comment looks less time consuming to read. Having shorter but more concise sentences also mean a lot more information regarding the student's achievement can be packed to the same comment length which is beneficial for everyone. 
 
 ### Comment self-assembly
 While laying out all of the comments, try to read them from top to bottom as if you are assembling a comment for a student. Create an imaginary student as a persona and replace the keywords according to the persona's attributes (gender, name, etc) to help you make the sentences clearer. This will help you know how the generated comments will be. Also, try to follow the logical structure of the grades. What is meant by this is, use scenarios that are as close as possible to real life grades. This will help you ensure that the comment is cohesive.
