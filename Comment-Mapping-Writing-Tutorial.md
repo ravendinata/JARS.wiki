@@ -143,7 +143,7 @@ Closing | Keep   up your good work, {short_name}! | Keep   practicing, {short_na
 </html>
 
 ## Example
-So, for example if we have a student named 'Fu'. 'Fu' scores as follows:
+So, for example if we have a student named "Fu". Fu scores as follows:
 - Shows good art expression: A
 - Has a creative way of using art media: B
 - Is able to use art to express ideas and feelings: A
