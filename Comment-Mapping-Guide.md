@@ -222,6 +222,9 @@ The comment generator currently supports the following keywords:
 - `{pronoun}`: This will be transformed into `He` or `She` according to the student's gender as listed in the grader report.
 - `{adjective}`: This will be transformed into `His` or `Her` according to the student's gender as listed in the grader report.
 - `{short_name}`: This will be transformed into the student's nickname or short name as listed in the grader report.
+> [!WARNING]
+> - These keywords are case sensitive! Always use lowercase when typing in these keywords.
+> - The curly braces `{}` are required! If you omit them, they will not be transformed to the correct words.
 
 ## Do It Yourself
 Now that you have known some key details in the workflow, try to make your own comment mapping.
