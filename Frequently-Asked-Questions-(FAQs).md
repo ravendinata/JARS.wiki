@@ -11,6 +11,11 @@ As of the time writing of this wiki, JARS can unfortunately only run on Windows 
 The JARS full installer packages an offline installer of Java Runtime Edition (JRE) as well as the entire Language Tool package which are both used for the autocorrect feature in the software. Alternatively, you can use the minimal installer if you feel that you don't need the autocorrect feature. With the minimal installer, installation of Java Runtime Edition (or simply Java) as well as Language Tool package is optional and can be done only when autocomplete is to be used.
 
 # Dependencies
+## JARS Dependencies List:
+- Microsoft Edge (for Database Viewer)
+- Java Runtime Edition (JRE) (for Report Generator Autocorrect)
+- Microsoft Office (for automatic PDF Report Generation)
+
 ## Why JARS require Java to be installed?
 JARS incorporates a grammar checking and auto-correction system called Language Tool (read more about Language Tool [here](https://languagetool.org/dev)). While Language Tool offers an online grammar checking endpoint, there are limitations to what the free cloud API can do. Hence, utilizing the opensource nature of Language Tool, the developer decided to put the server closer to the edge or simply offloading the processing to the user's device. One key consideration is the speed and the higher limits that locally serving the Language Tool server offers.
 
