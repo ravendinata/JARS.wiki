@@ -15,7 +15,7 @@
 > _\*\*)_ Although 8GB is **recommended**, 4GB should run well enough if the grammar checking feature is not intensively used.
 
 # JARS Dependencies List:
-- Microsoft Edge (for Database Viewer)
+- Microsoft Edge (for Database Viewer) - _This should generally be pre-installed by default on both Windows 10 and 11._
 - Java Runtime Edition (JRE) (for Report Generator Autocorrect)
 - Microsoft Office (for automatic PDF Report Generation)
 
