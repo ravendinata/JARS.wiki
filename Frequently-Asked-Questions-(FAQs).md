@@ -34,6 +34,10 @@ And due to all of the aforementioned reason(s) above, JARS requires users to hav
 > [!IMPORTANT] 
 > The COM service that JARS uses requires Desktop Microsoft Office to be installed. As in, you should be able to use Word directly on your desktop, **not** from your web browser such as Google Chrome, Mozilla Firefox, Opera Browser, etc. JARS will not be able to utilize the online/web version of Microsoft Office (Microsoft 365 Web).
 
+# Known Issues
+## Database Viewer blank and error message is shown on the console
+This issue is generally due to the Microsoft Edge not being installed on the computer. To overcome this, please install Microsoft Edge (You don't have to start using Edge and ditch whatever browser you have. You just need to install it.) Here is a link to Microsoft Edge download page: https://www.microsoft.com/id-id/edge/download. Once Microsoft Edge is installed, try to access any database again. If the issue still persists, go to Control Panel > Apps > Installed Apps and search for "Microsoft Edge WebView". Click on the three dots on the top right, click on "Modify". A new window should appear and you will see a button that says "Repair". Click on the "Repair" button and wait for the process to finish. Once the repair process is done, the database viewer should work properly.
+
 # Bug and Issue Reporting
 ## How can I report an issue I am having?
 There are two methods of reporting this. If you are able to provide full details of the bug and the potential cause (for example you can supply the error shown in the console), you can [open a new issue](https://github.com/ravendinata/JARS/issues) on this GitHub repository. Please take care to include all relevant details, include the entire trace of the error, how to reproduce the bug/issue, and the files that you use when the error happens.
