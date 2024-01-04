@@ -14,6 +14,11 @@
 > _\*)_ Intel Core i3-5005U sounds like a pretty high power processor but an Intel Celeron N4100 is actually faster than that processor - according to PassMark scores. So, please check your hardware accordingly and do not feel like a Celeron is weak if you have a celeron.  
 > _\*\*)_ Although 8GB is **recommended**, 4GB should run well enough if the grammar checking feature is not intensively used.
 
+# JARS Dependencies List:
+- Microsoft Edge (for Database Viewer)
+- Java Runtime Edition (JRE) (for Report Generator Autocorrect)
+- Microsoft Office (for automatic PDF Report Generation)
+
 # Install
 There are two installation types that JARS offers:
 1. Full installation - this installation includes the core JARS software, built-in resources, Java Runtime Edition and Language Tool package. Both dependencies are required to use the autocorrect feature.
