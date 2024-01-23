@@ -12,7 +12,7 @@ The JARS full installer packages an offline installer of Java Runtime Edition (J
 
 # Dependencies
 ## JARS Dependencies List:
-- Microsoft Edge (for Database Viewer)
+- Microsoft Edge (for Database Viewer) - *only applies for v1.1.0 and higher*
 - Java Runtime Edition (JRE) (for Report Generator Autocorrect)
 - Microsoft Office (for automatic PDF Report Generation)
 
