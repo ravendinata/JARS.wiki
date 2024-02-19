@@ -29,6 +29,9 @@ To use the feature, you should select the *AI-generated* option for the Comment 
 ![image](https://github.com/ravendinata/JARS/assets/61657795/47f056d4-3a4d-4bfb-a00e-3a9be449a2a8)
 Once selected, you can just start the report processing by clicking on the "Generate" button.
 
+## How JARS uses the AI service?
+Google's Gemini AI receives prompts to work on. JARS will generate a prompt that has a predefined structure, embed important details such as the different S&A goals and the grades, then it will send the prompt to Google AI's server. The Google AI server will authenticate the API key to make sure that the sender of the prompt is a registered user. Once done, the server will process the prompt and output an answer or a result. This result is then sent back to the JARS software to be processed so that only the important part, which is the comment, is inserted into the report.
+
 # Common Issues with the AI Comment Generator
 Now, when you are using AI-generated mode to generate the reports, you might encounter a couple of issues.
 
@@ -52,7 +55,7 @@ Notice the multiple occurrence of "Zoe". This is usually just a result of the AI
 
 ### Solution
 For all the problems with generated comment, you only have 3 solutions:
-1. Keep regenerating the report until a desired comment is generated.
+1. Keep regenerating the report until a desired comment is generated. Extra Information: AI is built to learn from what they have worked on. Which means, whenever we use the AI service to generate a comment, it will **reward** itself for what it has done. Which in turn, whenever it produces the output that we do not desire, it will still reward itself, thinking that it produced the "correct" output and hence it will keep making similar responses. To counter this, forcing the AI to keep regenerating on the exact same prompt will force it to "learn" to generate a different response.
 2. Write the comment yourself.
 3. Revert back to mapping based comment generation.
 
