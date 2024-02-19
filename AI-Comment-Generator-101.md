@@ -29,8 +29,33 @@ To use the feature, you should select the *AI-generated* option for the Comment 
 ![image](https://github.com/ravendinata/JARS/assets/61657795/47f056d4-3a4d-4bfb-a00e-3a9be449a2a8)
 Once selected, you can just start the report processing by clicking on the "Generate" button.
 
-## Common Issues with the AI Comment Generator
+# Common Issues with the AI Comment Generator
 Now, when you are using AI-generated mode to generate the reports, you might encounter a couple of issues.
-1. Generated comment does not follow the generic student comment format
-2. AI comment generator failing or stopping without generating output
-3. API key error
+
+## Generated comment does not follow the generic student comment format
+There are many ways a generic student comment format can be neglected:
+1. Rephrasing results in a comment that is too short:
+![image](https://github.com/ravendinata/JARS/assets/61657795/387bb350-7327-44d3-a348-58eebe9cfcc6)
+![image](https://github.com/ravendinata/JARS/assets/61657795/6a41b170-959c-4a74-b767-44b6404c9199)
+As you can see from the examples above, the comments generated were unreasonably short. This is primarily caused by the prompt to *shorten* a comment that exceeds the maximum comment length. Since these AIs are not actually that smart, when they see the prompt to *shorten* they end up over-compacting the supplied information.
+2. Generated content is in the format of a short letter slash memo:
+![image](https://github.com/ravendinata/JARS/assets/61657795/fbf00ea3-f35e-4d89-b89d-760141d0c365)
+This is not very common but may appear from time to time. Again, AI is not actually that smart and the often fail to understand basic instructions.
+3. Generated content sound dialogue-y:
+![image](https://github.com/ravendinata/JARS/assets/61657795/6c46f031-3cfa-4aab-a262-0c8607d4f122)
+![image](https://github.com/ravendinata/JARS/assets/61657795/315266bb-185c-4523-8cf1-096555b888fa)
+![image](https://github.com/ravendinata/JARS/assets/61657795/18a17486-23c0-488a-94f0-97a9b9eb05d1)
+Notice that the generated comments use a first person point of view (the usage of you instead of he/she). This is also not very common but may be hard to notice. And frankly, this kind of a comment can actually be used if desired. However, the general rule is to used third person point of view.
+4. Erroneous output:
+![image](https://github.com/ravendinata/JARS/assets/61657795/a095ea35-089d-424d-9f7d-eeaebe0a32b0)
+Notice the multiple occurrence of "Zoe". This is usually just a result of the AI trying to be creative.
+
+### Solution
+For all the problems with generated comment, you only have 3 solutions:
+1. Keep regenerating the report until a desired comment is generated.
+2. Write the comment yourself.
+3. Revert back to mapping based comment generation.
+
+## AI comment generator failing or stopping without generating output
+
+## API key error
