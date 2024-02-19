@@ -74,4 +74,18 @@ When the server stops there are 4 reasons represented by the following stop code
 
 When the error is a generic error, a brief explanation and summary of what happened should be displayed as an output.
 
+### Solution
+Generally, regenerating the report will help you fix this. However, if you have tried regenerating the report multiple times an it still fails, contact the developer at [raven.limadinata@jacschool.sch.id](mailto:raven.limadinata@jacschool.sch.id).
+
 ## API key error
+![image](https://github.com/ravendinata/JARS/assets/61657795/50c4150f-67ed-4631-b753-15bedd5d6806)
+API key error can happen due to multiple cases:
+1. You are using the pre-supplied API key and the pre-supplied key either becomes obsolete or is revoked by the administrator.
+2. You are using the pre-supplied API key and for some reason you accessed the configuration file and made changes that invalidates the pre-supplied API key.
+3. You are using your own API key and you revoked the API key on your Google AI Studio dashboard.
+4. You are using your own API key and you pasted the API key wrongly (not completely copied, changed something by accident, et cetera).
+
+### Solution
+If you have your own API key, try to copy and paste it again from the [Google AI Studio dashboard](https://ai.google.dev/).  
+or  
+If you use the pre-supplied key, try to get your own API key via the tutorial above, or contact the developer to consult whether a new key needs to be supplied by us or not.
