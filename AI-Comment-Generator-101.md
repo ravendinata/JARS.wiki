@@ -31,6 +31,8 @@ Once selected, you can just start the report processing by clicking on the "Gene
 
 ## How JARS uses the AI service?
 Google's Gemini AI receives prompts to work on. JARS will generate a prompt that has a predefined structure, embed important details such as the different S&A goals and the grades, then it will send the prompt to Google AI's server. The Google AI server will authenticate the API key to make sure that the sender of the prompt is a registered user. Once done, the server will process the prompt and output an answer or a result. This result is then sent back to the JARS software to be processed so that only the important part, which is the comment, is inserted into the report.
+> [!IMPORTANT]
+> Always check EACH of the generated comments in the reports! Computers are not as smart as humans because they do not have contextual understanding. They might make silly outputs that are do not make sense. JARS also prints errors into the generated report. So, ALWAYS CHECK THE GENERATED COMMENTS MANUALLY.
 
 # Common Issues with the AI Comment Generator
 Now, when you are using AI-generated mode to generate the reports, you might encounter a couple of issues.
