@@ -55,7 +55,8 @@ Notice the multiple occurrence of "Zoe". This is usually just a result of the AI
 
 ### Solution
 For all the problems with generated comment, you only have 3 solutions:
-1. Keep regenerating the report until a desired comment is generated. Extra Information: AI is built to learn from what they have worked on. Which means, whenever we use the AI service to generate a comment, it will **reward** itself for what it has done. Which in turn, whenever it produces the output that we do not desire, it will still reward itself, thinking that it produced the "correct" output and hence it will keep making similar responses. To counter this, forcing the AI to keep regenerating on the exact same prompt will force it to "learn" to generate a different response.
+1. Keep regenerating the report until a desired comment is generated. 
+>Extra Information: AI is built to learn from what they have worked on. Which means, whenever we use the AI service to generate a comment, it will **reward** itself for what it has done. Which in turn, whenever it produces the output that we do not desire, it will still reward itself, thinking that it produced the "correct" output and hence it will keep making similar responses. To counter this, forcing the AI to keep regenerating on the exact same prompt will force it to "learn" to generate a different response.
 2. Write the comment yourself.
 3. Revert back to mapping based comment generation.
 
